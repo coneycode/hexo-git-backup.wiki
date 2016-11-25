@@ -13,7 +13,7 @@ git-backup.
 
 ## 更新插件
 
-如果你安装时使用了 --save ， 那么当你更新之前首先得卸载原来的插件。
+如果你安装时使用了 --save ， 那么在你更新之前，首先得卸载原来的插件。
 
 `$ npm remove hexo-git-backup`
 
@@ -42,6 +42,8 @@ git-backup.
 
 `hexo b`
 
+来备份。
+
 ## 可选服务
 
 如果你想把主题也一起备份，只需要在_config.yml文件里加入`theme: theme name,theme name`
@@ -59,9 +61,9 @@ git-backup.
          gitcafe: git@github.com:xxx/xxx.git,branchName
 
 
-### 注意！如果你按照上面的主题备份步骤备份了主题，那目录中`themes/coney/.git`这个文件就会被移除掉。
+### 注意！如果你按照上面的主题备份步骤备份了主题，那目录中的`themes/coney/.git`这个文件就会被移除掉哦。
 
-如果你想DIY commit消息，只需要你在_config.yml文件里加上'message: update xxx'。
+如果你想DIY commit消息，只需要在_config.yml文件里加上一句'message: update xxx'。
 
     backup:
 
@@ -81,10 +83,10 @@ git-backup.
 
 ## 存在的问题
 
-电脑权限可能会导致问题。
+电脑权限可能会引起一些问题。
 
 ## Error: EISDIR, open
 
-权限导致的，使用'sudo hexo b'就可以了。
+权限导致的，直接使用'sudo hexo b'就可以了。
 
 `sudo hexo b`
